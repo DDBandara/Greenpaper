@@ -1,0 +1,156 @@
+.topbar {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    min-height: 56px;
+    padding: 10px 40px;
+    background: #1f6b3e;
+    color: #fff;
+}
+
+.topbar .logo {
+    margin: 0;
+    color: #fff;
+    font-size: 20px;
+    white-space: nowrap;
+}
+
+.topbar nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 22px;
+}
+
+.topbar nav a {
+    padding: 6px 0;
+    border-bottom: 2px solid transparent;
+    color: #fff;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.topbar nav a:hover,
+.topbar nav a.active {
+    border-bottom-color: #fff;
+}
+
+.topbar .user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: auto;
+    color: #fff;
+    white-space: nowrap;
+}
+
+.topbar .user a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.topbar .user a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 850px) {
+    .topbar {
+        flex-wrap: wrap;
+        padding: 12px 20px;
+    }
+
+    .topbar .user {
+        margin-left: 0;
+    }
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.actions button {
+    padding: 8px 11px;
+    border: 1px solid #1f6b3e;
+    background: #fff;
+    color: #1f6b3e;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.actions button:hover {
+    background: #1f6b3e;
+    color: #fff;
+}
+
+.actions button.reject {
+    border-color: #a32a2a;
+    color: #a32a2a;
+}
+
+.actions button.reject:hover {
+    background: #a32a2a;
+    color: #fff;
+}
+
+
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 4px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.theme-toggle:hover {
+    border-color: #fff;
+}
+
+.theme-toggle .sun {
+    display: none;
+}
+
+.theme-toggle .moon {
+    display: block;
+}
+
+[data-theme="dark"] .theme-toggle .sun {
+    display: block;
+}
+
+[data-theme="dark"] .theme-toggle .moon {
+    display: none;
+}
+
+[data-theme="dark"] .topbar {
+    background: #0f2c1b;
+    border-bottom: 1px solid #1f422b;
+}
+
+[data-theme="dark"] .actions button {
+    background: #171f1a;
+    border-color: #58b784;
+    color: #58b784;
+}
+
+[data-theme="dark"] .actions button:hover {
+    background: #58b784;
+    color: #0c1410;
+}
+
+[data-theme="dark"] .actions button.reject {
+    background: #171f1a;
+    border-color: #e06c64;
+    color: #f0a39e;
+}
+
+[data-theme="dark"] .actions button.reject:hover {
+    background: #e06c64;
+    color: #fff;
+}
